@@ -74,6 +74,7 @@ Solutions to LeetCode problems in C++ with clean code and approaches
 | [0058-length-of-last-word](https://github.com/tiwari12345aryan-ui/leetcode-questions-/tree/master/0058-length-of-last-word) |
 | [0242-valid-anagram](https://github.com/tiwari12345aryan-ui/leetcode-questions-/tree/master/0242-valid-anagram) |
 | [0678-valid-parenthesis-string](https://github.com/tiwari12345aryan-ui/leetcode-questions-/tree/master/0678-valid-parenthesis-string) |
+| [3894-traffic-signal-color](https://github.com/tiwari12345aryan-ui/leetcode-questions-/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -99,6 +100,7 @@ Solutions to LeetCode problems in C++ with clean code and approaches
 | ------- |
 | [2596-check-knight-tour-configuration](https://github.com/tiwari12345aryan-ui/leetcode-questions-/tree/master/2596-check-knight-tour-configuration) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/tiwari12345aryan-ui/leetcode-questions-/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3894-traffic-signal-color](https://github.com/tiwari12345aryan-ui/leetcode-questions-/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -108,6 +110,7 @@ Solutions to LeetCode problems in C++ with clean code and approaches
 | [3870-count-commas-in-range](https://github.com/tiwari12345aryan-ui/leetcode-questions-/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/tiwari12345aryan-ui/leetcode-questions-/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/tiwari12345aryan-ui/leetcode-questions-/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/tiwari12345aryan-ui/leetcode-questions-/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
